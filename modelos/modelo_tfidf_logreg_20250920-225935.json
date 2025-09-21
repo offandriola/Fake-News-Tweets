@@ -1,0 +1,23 @@
+{
+  "timestamp": "20250920-225935",
+  "classes": [
+    "fake",
+    "real"
+  ],
+  "vectorizer_vocab_size": 48810,
+  "params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_df": 0.9,
+    "max_features": 50000,
+    "solver": "liblinear",
+    "class_weight": "balanced",
+    "stopwords_count": 66
+  },
+  "threshold_fake": 0.42021273049328567,
+  "train_size": 17959,
+  "test_size": 4490
+}
